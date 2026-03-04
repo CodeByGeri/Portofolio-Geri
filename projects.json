@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Company Profile Modern",
+    "description": "Website profile bisnis dengan animasi scroll dan optimasi mobile.",
+    "category": "web",
+    "tag": "Web"
+  },
+  {
+    "title": "Dashboard Analytics",
+    "description": "Desain dashboard interaktif dengan visual data yang jelas.",
+    "category": "ui",
+    "tag": "UI/UX"
+  },
+  {
+    "title": "Task Manager App",
+    "description": "Aplikasi manajemen tugas dengan pengalaman pengguna sederhana.",
+    "category": "app",
+    "tag": "App"
+  },
+  {
+    "title": "Landing Page Produk",
+    "description": "Landing page conversion-focused dengan CTA strategis.",
+    "category": "web",
+    "tag": "Web"
+  },
+  {
+    "title": "Prototype Mobile UI",
+    "description": "Prototype antarmuka mobile dengan micro interaction.",
+    "category": "ui",
+    "tag": "UI/UX"
+  },
+  {
+    "title": "Inventory Tracker",
+    "description": "Aplikasi pencatatan inventaris berbasis web app responsif.",
+    "category": "app",
+    "tag": "App"
+  },
+  {
+    "title": "E-Commerce Showcase",
+    "description": "Katalog produk dinamis dengan pencarian cepat dan tampilan adaptif.",
+    "category": "web",
+    "tag": "Web"
+  },
+  {
+    "title": "Finance Mobile Kit",
+    "description": "UI kit aplikasi keuangan dengan komponen reusable dan clean visual.",
+    "category": "ui",
+    "tag": "UI/UX"
+  }
+]

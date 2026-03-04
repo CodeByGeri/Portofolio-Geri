@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | GERI KASVAROF</title>
+  <meta name="description" content="Portofolio interaktif GERI KASVAROF - Programer" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0ea5e9',
+            accent: '#22c55e',
+            dark: '#0f172a'
+          },
+          fontFamily: {
+            display: ['Poppins', 'sans-serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-slate-950 text-slate-100 font-body antialiased overflow-x-hidden">
+  <!-- Preloader saat halaman pertama kali dibuka -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-mark">GK</div>
+    <p>Loading Portfolio...</p>
+  </div>
+
+  <!-- Lapisan background dekoratif dan partikel animasi -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="aurora-layer" aria-hidden="true"></div>
+  <div id="starfield" class="starfield" aria-hidden="true"></div>
+  <div id="meteors" class="meteors" aria-hidden="true"></div>
+  <div id="lightTrails" class="light-trails" aria-hidden="true"></div>
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="pointer-events-none fixed inset-0 -z-10">
+    <div class="absolute -top-28 -left-20 h-72 w-72 rounded-full bg-cyan-500/20 blur-3xl animate-pulse"></div>
+    <div class="absolute top-1/3 -right-20 h-80 w-80 rounded-full bg-emerald-500/20 blur-3xl animate-pulse [animation-delay:600ms]"></div>
+    <div class="absolute -bottom-20 left-1/3 h-72 w-72 rounded-full bg-sky-400/10 blur-3xl"></div>
+  </div>
+
+  <!-- Header tetap (logo, menu navigasi, tombol mode) -->
+  <header class="fixed top-0 z-50 w-full border-b border-slate-800/70 bg-slate-950/70 backdrop-blur-xl">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-2 py-3 sm:px-6 lg:px-8">
+      <!-- Tombol menu khusus mobile -->
+      <button id="menuBtn" class="mr-2 inline-flex items-center rounded-lg border border-slate-700 p-1 text-slate-200 lg:hidden" aria-label="Toggle menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <div class="mr-auto flex items-center gap-2 lg:mr-0">
+        <!-- Nama brand / identitas portofolio -->
+        <a href="#home" class="group text-left font-display text-base font-bold tracking-wide text-white sm:text-lg">
+          GERI <span class="text-primary transition group-hover:text-accent">KASVAROF</span>
+        </a>
+      </div>
+
+      <!-- Daftar menu navigasi section -->
+      <ul id="menu" class="absolute left-0 top-full hidden w-full flex-col gap-2 border-b border-slate-800 bg-slate-950/95 px-4 py-4 lg:ml-auto lg:static lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-6 lg:border-0 lg:bg-transparent lg:p-0">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">Tentang</a></li>
+        <li><a class="nav-link" href="#skills">Skill</a></li>
+        <li><a class="nav-link" href="#projects">Project</a></li>
+        <li><a class="nav-link" href="#contact">Kontak</a></li>
+      </ul>
+
+      <!-- Tombol ganti tema dark/light -->
+      <button id="themeBtn" class="ml-auto inline-flex h-8 w-8 items-center justify-center rounded-full border border-slate-700 bg-slate-900/70 text-[11px] text-slate-200 transition hover:border-cyan-400 hover:text-cyan-300 sm:h-auto sm:w-auto sm:gap-2 sm:px-3 sm:py-2 sm:text-xs lg:ml-3" aria-label="Toggle theme">
+        <span id="themeIcon" class="leading-none">🌙</span>
+        <span id="themeText" class="hidden sm:inline">Dark</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section hero: perkenalan, CTA, statistik, dan foto profil -->
+    <section id="home" class="relative mx-auto grid min-h-screen max-w-7xl items-center gap-10 px-4 pt-28 sm:px-6 lg:grid-cols-2 lg:px-8">
+      <div>
+        <!-- Badge status ketersediaan freelance -->
+        <p class="reveal availability-badge mb-4 inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-900/70 px-4 py-2 text-xs text-slate-300 sm:text-sm">
+          <span class="h-2 w-2 rounded-full bg-accent animate-ping"></span>
+          Available for freelance projects
+        </p>
+
+        <h1 class="reveal hero-name font-display text-3xl font-extrabold leading-tight text-white sm:text-5xl lg:text-7xl">
+          <span class="glitch-text" data-text="GERI KASVAROF">GERI KASVAROF</span>
+        </h1>
+
+        <p class="reveal mt-4 max-w-3xl text-base text-slate-300 sm:text-lg lg:text-xl">
+          Saya adalah <span class="text-primary font-semibold" id="typing"></span>
+          yang fokus membangun website modern, cepat, dan menarik.
+        </p>
+
+        <div class="reveal mt-8 flex flex-wrap items-center gap-4">
+          <!-- Tombol aksi utama -->
+          <a href="#projects" class="btn-main">Lihat Project</a>
+          <a href="#contact" class="btn-alt">Hubungi Saya</a>
+        </div>
+
+        <!-- Daftar tautan media sosial -->
+        <div class="reveal mt-6 flex flex-wrap gap-3">
+          <a class="social-link" href="https://github.com/CodeByGeri" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1 2.1.8 2.6.7.1-.7.4-1.1.7-1.4-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.1-3.2-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.1 1.2a10.7 10.7 0 0 1 5.7 0c2.2-1.5 3.1-1.2 3.1-1.2.6 1.6.2 2.8.1 3.1.7.9 1.1 1.9 1.1 3.2 0 4.5-2.7 5.4-5.3 5.7.4.3.8 1 .8 2v3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+            <span class="social-label">GitHub</span>
+          </a>
+          <a class="social-link" href="https://www.instagram.com/codebygeri" target="_blank" rel="noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 1.8A4 4 0 0 0 3.8 7.8v8.4a4 4 0 0 0 4 4h8.4a4 4 0 0 0 4-4V7.8a4 4 0 0 0-4-4H7.8Zm9.1 1.3a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z"/></svg>
+            <span class="social-label">Instagram</span>
+          </a>
+          <a class="social-link" href="https://www.tiktok.com/@codebygeri" target="_blank" rel="noreferrer" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.8 3h2.8a4.8 4.8 0 0 0 3.4 3.5v2.8a7.4 7.4 0 0 1-3.4-.8v5.8a6.3 6.3 0 1 1-6.3-6.3h.5v2.8h-.5a3.5 3.5 0 1 0 3.5 3.5V3Z"/></svg>
+            <span class="social-label">TikTok</span>
+          </a>
+          <a class="social-link" href="https://www.youtube.com/@erahher" target="_blank" rel="noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.3-.4-4.8a2.5 2.5 0 0 0-1.7-1.7C19.4 5 12 5 12 5s-7.4 0-8.9.5A2.5 2.5 0 0 0 1.4 7.2C1 8.7 1 12 1 12s0 3.3.4 4.8a2.5 2.5 0 0 0 1.7 1.7C4.6 19 12 19 12 19s7.4 0 8.9-.5a2.5 2.5 0 0 0 1.7-1.7c.4-1.5.4-4.8.4-4.8ZM10 15.5v-7l6 3.5-6 3.5Z"/></svg>
+            <span class="social-label">YouTube</span>
+          </a>
+          <a class="social-link" href="https://wa.me/62895356837447" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.7 17.1L2.3 22l5-1.3A11 11 0 1 0 20.5 3.5Zm-8.5 17a9 9 0 0 1-4.6-1.3l-.3-.2-2.9.8.8-2.8-.2-.3A9 9 0 1 1 12 20.5Zm5-6.7c-.3-.1-1.8-.9-2.1-1s-.5-.1-.7.2l-.9 1c-.2.2-.3.2-.6.1a7.3 7.3 0 0 1-3.6-3.2c-.2-.3 0-.4.1-.6l.7-.8c.1-.2.2-.3.3-.5a.6.6 0 0 0 0-.5L9.3 6.3c-.1-.3-.3-.3-.5-.3H8.4a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3 1 2.5 1.1 2.7a10.8 10.8 0 0 0 4.2 3.8c2.6 1 2.6.7 3 .7.5 0 1.7-.7 2-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.3Z"/></svg>
+            <span class="social-label">WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Kartu statistik singkat -->
+        <div class="reveal mt-12 grid w-full gap-4 sm:grid-cols-3">
+          <article class="glass-card p-5">
+            <h3 class="text-3xl font-bold text-white"><span class="counter" data-target="3">0</span>+</h3>
+            <p class="text-sm text-slate-300">Tahun pengalaman coding</p>
+          </article>
+          <article class="glass-card p-5">
+            <h3 class="text-3xl font-bold text-white"><span class="counter" data-target="28">0</span>+</h3>
+            <p class="text-sm text-slate-300">Project diselesaikan</p>
+          </article>
+          <article class="glass-card p-5">
+            <h3 class="text-3xl font-bold text-white"><span class="counter" data-target="15">0</span>+</h3>
+            <p class="text-sm text-slate-300">Client puas</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Kolom visual profil dengan efek orbit dan nametag drag -->
+      <div class="reveal profile-wrap">
+        <div class="photo-orb"></div>
+        <div class="profile-ring" aria-hidden="true"></div>
+        <div class="orbit o1" aria-hidden="true"><span></span></div>
+        <div class="orbit o2" aria-hidden="true"><span></span></div>
+        <span class="float-badge b1">Creative UI</span>
+        <span class="float-badge b2">Fast Build</span>
+        <span class="float-badge b3">Interactive</span>
+        <img
+          src="img/imgprofil.jpeg"
+          alt="Foto Geri Kasvarof"
+          class="profile-photo"
+        />
+        <article id="dragTag" class="floating-nametag" aria-label="Nametag draggable">
+          <p class="text-xs uppercase tracking-[0.2em] text-cyan-300">Programer</p>
+          <h3 class="mt-1 text-lg font-bold text-white">GERI KASVAROF</h3>
+          <p class="mt-1 text-xs text-slate-300">Drag kartu ini ke posisi yang kamu suka</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ticker teknologi berjalan -->
+    <section class="mx-auto max-w-7xl px-4 pb-1 sm:px-6 lg:px-8 parallax-item" data-parallax-speed="0.02" aria-label="Tech ticker">
+      <div class="ticker-wrap reveal">
+        <div class="ticker-track">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Tailwind CSS</span><span>UI Motion</span><span>Responsive Design</span><span>Git Workflow</span><span>Web Performance</span>
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Tailwind CSS</span><span>UI Motion</span><span>Responsive Design</span><span>Git Workflow</span><span>Web Performance</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section tentang saya -->
+    <section id="about" class="mx-auto max-w-7xl px-4 pt-4 pb-14 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-2 lg:gap-10">
+        <div class="reveal glass-card p-6 sm:p-8">
+          <h2 class="section-title">Tentang Saya</h2>
+          <p class="mt-4 text-slate-300 leading-relaxed">
+            Saya GERI KASVAROF, seorang Programer yang senang mengubah ide menjadi produk digital yang responsif dan estetik.
+            Saya terbiasa dengan alur kerja clean code, performa yang stabil, dan pengalaman pengguna yang nyaman di semua ukuran layar.
+          </p>
+          <p class="mt-4 text-slate-300 leading-relaxed">
+            Prioritas saya adalah membangun aplikasi web yang terlihat bagus, terasa cepat, dan mudah digunakan.
+          </p>
+        </div>
+
+        <div class="reveal grid gap-4 sm:grid-cols-2">
+          <article class="glass-card p-5 tilt-card">
+            <h3 class="font-semibold text-primary">Frontend</h3>
+            <p class="mt-2 text-sm text-slate-300">HTML, CSS, JavaScript, Tailwind CSS, UI Animation</p>
+          </article>
+          <article class="glass-card p-5 tilt-card">
+            <h3 class="font-semibold text-primary">Backend</h3>
+            <p class="mt-2 text-sm text-slate-300">Node.js, API Integration, Database Basic</p>
+          </article>
+          <article class="glass-card p-5 tilt-card">
+            <h3 class="font-semibold text-primary">Performance</h3>
+            <p class="mt-2 text-sm text-slate-300">Optimasi loading, responsive design, semantic layout</p>
+          </article>
+          <article class="glass-card p-5 tilt-card">
+            <h3 class="font-semibold text-primary">Workflow</h3>
+            <p class="mt-2 text-sm text-slate-300">Git versioning, reusable component, maintainable code</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section skill dengan progress animasi -->
+    <section id="skills" class="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
+      <div class="reveal mb-8">
+        <h2 class="section-title">Skill Utama</h2>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="reveal skill-pill">
+          <div class="skill-row"><span>HTML5</span><span class="skill-value" data-target="95">0%</span></div>
+          <div class="skill-meter"><span class="skill-fill" data-fill="95"></span></div>
+        </div>
+        <div class="reveal skill-pill">
+          <div class="skill-row"><span>CSS3</span><span class="skill-value" data-target="90">0%</span></div>
+          <div class="skill-meter"><span class="skill-fill" data-fill="90"></span></div>
+        </div>
+        <div class="reveal skill-pill">
+          <div class="skill-row"><span>JavaScript</span><span class="skill-value" data-target="88">0%</span></div>
+          <div class="skill-meter"><span class="skill-fill" data-fill="88"></span></div>
+        </div>
+        <div class="reveal skill-pill">
+          <div class="skill-row"><span>Tailwind CSS</span><span class="skill-value" data-target="92">0%</span></div>
+          <div class="skill-meter"><span class="skill-fill" data-fill="92"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section project dengan filter kategori -->
+    <section id="projects" class="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <h2 class="section-title reveal">Project Pilihan</h2>
+        <div class="reveal flex flex-wrap gap-2" id="filters">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="ui">UI/UX</button>
+          <button class="filter-btn" data-filter="app">App</button>
+        </div>
+      </div>
+
+      <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" id="projectGrid">
+        <article class="project-card reveal" data-category="web">
+          <h3 class="project-title">Memuat Project...</h3>
+          <p>Data project sedang diproses.</p>
+          <span class="project-tag">Loading</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section kontak (form + kirim WA / email) -->
+    <section id="contact" class="mx-auto max-w-7xl px-4 pb-24 sm:px-6 lg:px-8">
+      <div class="reveal glass-card p-6 sm:p-8 lg:p-10">
+        <h2 class="section-title">Mari Kolaborasi</h2>
+        <p class="mt-3 text-slate-300">Siap membangun website yang cepat, interaktif, dan siap dipakai bisnis.</p>
+
+        <form id="contactForm" class="mt-8 grid gap-4 sm:grid-cols-2">
+          <input id="nameInput" type="text" placeholder="Nama" class="form-input sm:col-span-1" required />
+          <input id="emailInput" type="email" placeholder="Email" class="form-input sm:col-span-1" required />
+          <input id="subjectInput" type="text" placeholder="Subjek" class="form-input sm:col-span-2" required />
+          <textarea id="messageInput" rows="4" placeholder="Pesan" class="form-input sm:col-span-2" required></textarea>
+
+          <div class="sm:col-span-2 flex flex-wrap gap-3">
+            <button id="sendWhatsappBtn" type="submit" class="btn-main">Kirim ke WhatsApp</button>
+            <button id="sendEmailBtn" type="button" class="btn-alt">Kirim ke Email</button>
+          </div>
+
+          <p id="formStatus" class="sm:col-span-2 text-sm text-slate-300"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer sederhana -->
+  <footer class="border-t border-slate-800 py-6 text-center text-sm text-slate-400">
+    © <span id="year"></span> GERI KASVAROF - Programer
+  </footer>
+
+  <!-- Script utama interaksi halaman -->
+  <script src="script.js"></script>
+</body>
+</html>
